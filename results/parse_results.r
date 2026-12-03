@@ -33,6 +33,6 @@ read.pcibex <- function(filepath, auto.colnames=TRUE, fun.col=function(col,cols)
 }
 
 # Read in results file
-file_name <- "/Users/lli/Desktop/code/projects/modals/results/pilot_results.csv"
+file_name <- "/Users/lli/Desktop/code/projects/modals/results/pilot_results_hard.csv"
 results <- read.pcibex(file_name)
 write.csv(results, file_name, row.names = FALSE)
